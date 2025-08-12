@@ -1,0 +1,22 @@
+{
+	"compilerOptions": {
+		"outDir": "./dist/",
+		"noImplicitAny": true,
+		"module": "ESNext",
+		"target": "es5",
+		"jsx": "react-jsx", // указали это и теперь не нужно импортировать реакт везде
+		"allowJs": true,
+		"moduleResolution": "node", // работа с commonJS
+		"allowSyntheticDefaultImports": true, //
+		"esModuleInterop": true, // помогает с импортами чтобы не писать * as ...
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["./src/*"]
+		}
+	},
+	"ts-node": {
+		"compilerOptions": {
+			"module": "CommonJS"
+		}
+	}
+}
